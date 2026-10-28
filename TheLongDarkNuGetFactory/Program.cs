@@ -1,7 +1,5 @@
 ﻿using AsmResolver.DotNet;
 using ICSharpCode.SharpZipLib.Zip;
-using System;
-using System.IO;
 using System.Text;
 
 namespace TheLongDarkNuGetFactory;
@@ -9,7 +7,7 @@ namespace TheLongDarkNuGetFactory;
 internal class Program
 {
 
-	static string outputfolder { get; set; } = $"../../../../Nuget";
+	static string outputfolder { get; set; } = $"./Nuget";
 
 	static void Main(string[] args)
 	{
